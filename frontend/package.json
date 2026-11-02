@@ -2,6 +2,7 @@
   "name": "qr-frontend",
   "version": "0.1.1",
   "private": true,
+  "license": "MIT",
   "scripts": {
     "dev": "node node_modules/next/dist/bin/next dev",
     "build": "node node_modules/next/dist/bin/next build",

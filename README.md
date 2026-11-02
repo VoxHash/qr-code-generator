@@ -145,7 +145,7 @@ See [docs/installation.md](docs/installation.md#deployment) for step-by-step dep
 
 ## 📄 License
 
-This project is licensed under the terms in [LICENSE](LICENSE).
+This project is licensed under the [MIT License](LICENSE) (SPDX: `MIT`).
 
 ## 📞 Support
 
